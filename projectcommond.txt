@@ -1,0 +1,24 @@
+sudo apt update && sudo apt upgrade -y
+sudo apt install nginx -y
+sudo apt remove nginx -y
+sudo adduser devuser
+sudo usermod -aG sudo devuser
+sudo deluser devuser
+chmod 755 file.txt
+sudo chown devuser:devuser file.txt
+sudo systemctl status nginx
+sudo systemctl start nginx
+sudo systemctl restart nginx
+sudo systemctl stop nginx
+sudo systemctl enable nginx
+sudo ufw allow OpenSSH
+sudo ufw allow 80
+sudo ufw allow 443
+sudo ufw enable
+sudo ufw status
+ip a
+df -h
+free -h
+uname -a
+uptime
+top
